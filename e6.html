@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        form {
+            background-color: white;
+        }
+
+        aside {
+            background-color: lightyellow;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+        }
+        form {
+    background-color: white;
+    width: 55%;
+    float: left;
+}
+
+aside {
+    background-color: lightyellow;
+    width: 45%;
+    float: right;
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Student Registration Form</h1>
+        <p>Enter your details and choose your course and interests.</p>
+    </header>
+
+    <form><img align="right" src="/Users/kirtibhola/Downloads/WhatsApp Image 2026-10-15 at 16.31.02.jpeg"width="400" height="380" >
+           
+        <h2>Personal Information</h2> 
+           
+
+        <p>Full name:<br>
+            <input type="text" name="name">
+        </p>
+
+        <p>Email address:<br>
+            <input type="email" name="email">
+        </p>
+
+        <p>Phone number:<br>
+            <input type="tel" name="phone">
+        </p>
+
+        <p>Date of birth:<br>
+            <input type="date" name="date-of-birth">
+        </p>
+
+        <p>Gender:<br>
+            <input type="radio" name="gender" value="female"> Female<br>
+            <input type="radio" name="gender" value="male"> Male<br>
+            <input type="radio" name="gender" value="prefer-not-to-say">
+            Prefer not to say
+        </p>
+
+        <hr><img align="right" src="/Users/kirtibhola/Downloads/WhatsApp Image 2026-10-20 at 18.29.03.jpeg"width="280" height="260" >
+           
+
+        <h2>Address Information</h2>
+
+        <p>Home address:<br>
+            <textarea name="address" rows="3" cols="35"></textarea>
+        </p>
+
+        <p>City:<br>
+            <input type="text" name="city">
+        </p>
+
+        <p>State:<br>
+            <select name="state">
+                <option value="">Choose a state</option>
+                <option>Haryana</option>
+                <option>Punjab</option>
+                <option>Delhi</option>
+                <option>Other</option>
+            </select>
+        </p>
+
+        <hr><img align="right" src="/Users/kirtibhola/Downloads/WhatsApp Image 2026-10-20 at 18.29.16.jpeg"width="350" height="310" >
+           
+
+        <h2>Course Information</h2>
+
+        <p>Choose a course:<br>
+            <select name="course">
+                <option value="">Select a course</option>
+                <option>Introduction to Web Technologies</option>
+                <option>Fundamentals of Computer Science</option>
+                <option>Linear Algebra and Calculus</option>
+                <option>Structured Programming Concepts</option>
+            </select>
+        </p>
+
+        <p>Year of study:<br>
+            <input type="radio" name="year" value="first"> First Year<br>
+            <input type="radio" name="year" value="second"> Second Year<br>
+            <input type="radio" name="year" value="third"> Third Year<br>
+            <input type="radio" name="year" value="fourth"> Fourth Year
+        </p>
+
+        <p>Preferred study mode:<br>
+            <input type="radio" name="mode" value="campus"> On campus<br>
+            <input type="radio" name="mode" value="online"> Online<br>
+            <input type="radio" name="mode" value="hybrid"> Hybrid
+        </p>
+   
+        <hr><img align="right" src="/Users/kirtibhola/Downloads/WhatsApp Image 2026-10-20 at 18.45.16.jpeg"width="400" height="220" >
+        
+
+        <h2>Interests and Activities</h2>
+        <p>Select activities you enjoy:</p>
+
+        <input type="checkbox" name="interest" value="reading"> Reading<br>
+        <input type="checkbox" name="interest" value="music"> Music<br>
+        <input type="checkbox" name="interest" value="dance"> Dancing<br>
+        <input type="checkbox" name="interest" value="sports"> Sports<br>
+        <input type="checkbox" name="interest" value="coding"> Coding<br>
+        <input type="checkbox" name="interest" value="drama"> Drama
+
+        <hr><img align="right" src="/Users/kirtibhola/Downloads/WhatsApp Image 2026-10-20 at 18.44.54.jpeg"width="250" height="220" >
+        
+
+        <h2>About Yourself</h2>
+        <p>Tell us a little about yourself:<br>
+            <textarea name="about" rows="4" cols="35"></textarea>
+        </p>
+
+        <p>
+              <input type="checkbox" name="confirmation">
+              I confirm that the information I entered is correct.
+            </p>
+
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Clear Form</button>
+    </form>
+<aside>
+    <h2>How to Complete the Form</h2>
+    <p>Start by entering your personal details, such as your name, email address, phone number, and date of birth.</p>
+    <p>Next, enter your home address and city, then choose your state from the list.</p>
+    <p>Choose one course, one year of study, and one study mode.</p>
+    <p>Select all the interests that apply. You can choose more than one interest.</p>
+    <p>Finally, write a little about yourself and check the confirmation box.</p>
+
+    <hr>
+
+    <h2>About the Form</h2>
+    <p>This form demonstrates how HTML can collect information from a student. It contains personal, address, and course details, along with interests and an area for a longer answer.</p>
+    <p>This is a practical exercise. The form does not save or send your answers to the college.</p>
+
+    <hr>
+
+    <h2>Form Elements</h2>
+    <p><b>Text box:</b> Enters a short answer, such as a name or city.</p>
+    <p><b>Email field:</b> Enters an email address.</p>
+    <p><b>Date field:</b> Chooses a date from a calendar.</p>
+    <p><b>Radio buttons:</b> Choose one option from a group.</p>
+    <p><b>Checkboxes:</b> Choose one or more options.</p>
+    <p><b>Dropdown menu:</b> Shows choices in a list.</p>
+    <p><b>Text area:</b> Enters a longer answer.</p>
+    <hr>
+
+<h2>Why Registration Forms Are Useful</h2>
+<p>
+    A registration form gathers information in an organized way.
+    It helps a college know which course a student wants to study
+    and how to contact them.
+</p>
+
+<hr>
+
+
+
+<hr>
+
+<h2>What I Learned</h2>
+<p>
+    In this practical, I learned how to use text boxes, radio buttons,
+    checkboxes, dropdown menus, and text areas in an HTML form.
+</p>
+<h2>Good Form Design</h2>
+<p>
+    Each question should have a clear label. The choices should be
+    easy to understand, and related questions should be placed together.
+</p>
+<hr>
+
+<h2>Important Note</h2>
+<p>
+    A real registration form should keep personal information private.
+    This sample form is for practice and does not save or send information.
+</p>
+
+    <hr>
+
+    <h2>Observation</h2>
+    <p>The form uses different controls for different kinds of answers. Radio buttons are useful when only one choice is allowed. Checkboxes are useful when a student can select several interests.</p>
+
+    <hr>
+
+    <h2>Conclusion</h2>
+    <p>This practical demonstrates how to create a student registration form using HTML. It includes text fields, a date field, radio buttons, checkboxes, dropdown menus, text areas, and buttons.</p>
+</aside>
+</body>
+</html>

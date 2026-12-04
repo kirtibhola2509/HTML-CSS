@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #grad1 {
+                height: 200px;
+                background-color: lightcoral;
+                background-image: linear-gradient(to lightcoral, lightgreen , blue);
+            }
+            #grad2 {
+                 height: 200px;
+                background-color: lightcoral;
+                background-image: linear-gradient(to lightcoral, lightgreen , tomato, rgb(0, 238, 255), blue, red , beige);
+            }
+             #grad2 {
+                 height: 200px;
+                background-color: lightcoral;
+                background-image: linear-gradient( lightcoral 10% , lightgreen 80% , blue 20%);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Linear Gradient- Multi Color Stops</h1>
+        <p>Colors stops are spaced evenly when no percents are specified.</p>
+        <h2>3 Color stops(evenly spaced):</h2>
+        <div id="grad1"></div>
+         <h2>7 Color stops(evenly spaced):</h2>
+        <div id="grad2"></div>
+         <h2>3 Color stops(not evenly spaced):</h2>
+        <div id="grad3"></div>
+    </body>
+</html>

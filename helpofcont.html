@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Container Rows</title>
+
+    <style>
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 10px;
+            background-color: blueviolet;
+        }
+
+        .row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .box {
+            background-color: palevioletred;
+            padding: 30px;
+            text-align: center;
+            border: 2px solid black;
+            flex: 1;
+        }
+
+        .one {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Row 1 -->
+        <div class="row">
+            <div class="box one">Row 1 - Full Width</div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="row">
+            <div class="box">Part 1</div>
+            <div class="box">Part 2</div>
+        </div>
+
+       
+        </div>
+
+    </div>
+
+</body>
+</html>

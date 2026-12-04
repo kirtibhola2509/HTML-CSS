@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>CSS Justify Content Example</title>
+ 
+   <style>
+       .container {
+           display: flex;
+           background-color: lightcoral;
+           height: 100px;
+           margin-bottom: 20px;
+       }
+ 
+       .box {
+           background-color: lightblue;
+           padding: 20px;
+           margin: 5px;
+           text-align: center;
+       }
+ 
+       .start {
+           justify-content: flex-start;
+       }
+ 
+       .end {
+           justify-content: flex-end;
+       }
+ 
+       .center {
+           justify-content: center;
+       }
+ 
+       .between {
+           justify-content: space-between;
+       }
+ 
+       .around {
+           justify-content: space-around;
+       }
+ 
+       .evenly {
+           justify-content: space-evenly;
+       }
+   </style>
+</head>
+ 
+<body>
+ 
+   <h2>(1). Flex Start</h2>
+   <div class="container start">
+       <div class="box">Box 1</div>
+       <div class="box">Box 2</div>
+       
+   </div>
+ 
+   <h2>(2). Flex End</h2>
+   <div class="container end">
+       <div class="box">Box 1</div>
+       <div class="box">Box 2</div>
+      
+   </div>
+ 
+   <h2>(3). Center</h2>
+   <div class="container center">
+       <div class="box">Box 1</div>
+       <div class="box">Box 2</div>
+       
+   </div>
+ 
+   <h2>(4). Space Between</h2>
+   <div class="container between">
+       <div class="box">Box 1</div>
+       <div class="box">Box 2</div>
+       
+   </div>
+ 
+   <h2>(5). Space Around</h2>
+   <div class="container around">
+       <div class="box">Box 1</div>
+       <div class="box">Box 2</div>
+       
+   </div>
+ 
+   <h2>(6). Space Evenly</h2>
+   <div class="container evenly">
+       <div class="box">Box 1</div>
+       <div class="box">Box 2</div>
+     
+   </div>
+ 
+</body>
+</html>
