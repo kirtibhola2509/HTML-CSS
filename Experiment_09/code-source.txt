@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+background-color: lightpink;
+}
+header {
+background-color: rgb(0, 132, 139);
+color: white;
+}
+nav {
+background-color: lightyellow;
+}
+fieldset {
+background-color: white;
+border: 2px solid darkblue;
+}
+legend, h2, h3 {
+color: darkblue;
+}
+th {
+background-color: darkblue;
+color: white;
+}
+button {
+background-color: darkblue;
+color: white;
+}
+</style>
+<title>College Student Portal</title>
+</head>
+<body>
+<header>
+<h1 align="center">
+<font color="darkblue">College Student Portal</font>
+</h1>
+<p align="center">A place for student information and college notices</p>
+</header>
+<hr>
+<nav>
+<p align="center">
+<a href="#home">Home</a> |
+<a href="#courses">My Courses</a> |
+<a href="#notices">Notices</a> |
+<a href="#schedule">Schedule</a> |
+<a href="#support">Student Support</a>
+</p>
+</nav>
+<hr>
+<table width="100%">
+<tr>
+<!-- Left column: portal sections -->
+<td width="60%" valign="top">
+<main>
+<section id="home">
+<fieldset>
+<legend><b>Welcome</b></legend>
+<h2>Hello, Student!</h2>
+<p>
+Welcome to the College Student Portal. This page brings
+together course information, college notices, a sample
+schedule, and contact details.
+</p>
+<p>
+Use the navigation links at the top of the page to find the
+information you need.
+</p>
+<p><b>Feedback:</b> You are viewing the portal home section.</p>
+</fieldset>
+</section>
+<br>
+<section id="courses">
+<fieldset>
+<legend><b>My Courses</b></legend>
+<p>These are examples of courses in the student timetable:</p>
+<ul>
+<li>Introduction to Web Technologies</li>
+<li>Fundamentals of Computer Science</li>
+<li>Linear Algebra and Calculus</li>
+<li>Structured Programming Concepts</li>
+</ul>
+<p>
+Select a course name in your actual college portal to see its
+lessons and learning materials.
+</p>
+<p><b>Feedback:</b> The course list is displayed.</p>
+</fieldset>
+</section>
+<br>
+<section id="notices">
+<fieldset>
+<legend><b>College Notices</b></legend>
+<article>
+<h3>Practical File Reminder</h3>
+<p>
+Review your practical work and follow your teacher’s
+submission instructions.
+</p>
+</article>
+<article>
+<h3>Classroom Update</h3>
+<p>
+Check with your teacher or college for the latest classroom
+and timetable information.
+</p>
+</article>
+<article>
+<h3>Student Activities</h3>
+<p>
+Students can contact the college office to learn about
+upcoming events and activities.
+</p>
+</article>
+<p><b>Feedback:</b> You have reached the notices section.</p>
+</fieldset>
+</section>
+<br>
+<section id="schedule">
+<fieldset>
+<legend><b>Sample Weekly Schedule</b></legend>
+<table border="1">
+<tr>
+<th>Day</th>
+<th>Class</th>
+<th>Subject</th>
+</tr>
+<tr>
+<td>Monday</td>
+<td>Morning</td>
+<td>Web Technologies</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>Morning</td>
+<td>Computer Science</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td>Morning</td>
+<td>Linear Algebra</td>
+</tr>
+<tr>
+<td>Thursday</td>
+<td>Morning</td>
+<td>Programming Concepts</td>
+</tr>
+<tr>
+<td>Friday</td>
+<td>Morning</td>
+<td>Practical Work</td>
+</tr>
+</table>
+<p>
+This is only a sample schedule. Follow the timetable provided
+by your college.
+</p>
+<p><b>Feedback:</b> The sample schedule is shown above.</p>
+</fieldset>
+</section>
+</main>
+</td>
+<!-- Right column: links and support -->
+<td width="40%" valign="top">
+<aside>
+<fieldset>
+<legend><b>Quick Links</b></legend>
+<p>
+<a href="#courses">View course information</a>
+</p>
+<p>
+<a href="#notices">Read college notices</a>
+</p>
+<p>
+<a href="#schedule">View sample schedule</a>
+</p>
+<p>
+These links take you to sections on this page.
+</p>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Helpful Reminders</b></legend>
+<ul>
+<li>Check college notices regularly.</li>
+<li>Keep track of class and assignment dates.</li>
+<li>Ask your teacher if an instruction is unclear.</li>
+<li>Keep a copy of your practical work.</li>
+</ul>
+</fieldset>
+<br>
+<section id="support">
+<fieldset>
+<legend><b>Student Support</b></legend>
+<p>
+If you need help with a course or college service, contact
+your teacher or the college office.
+</p>
+<p>
+<a href="mailto:help@example.com">Email Student Support</a>
+</p>
+<p>
+<button type="button">Contact the College Office</button>
+</p>
+<p>
+<b>Feedback:</b> Use the email link to prepare a message to
+student support.
+</p>
+</fieldset>
+</section>
+<br>
+<fieldset>
+<legend><b>About This Portal</b></legend>
+<p>
+A student portal helps organize useful college information in
+one place.
+</p>
+<p>
+The navigation links, headings, and sections make information
+easier to find.
+</p>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Conclusion</b></legend>
+<p>
+I created a sample student portal with navigation links, course
+information, notices, a schedule, and student support details.
+</p>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Student Portal Tips</b></legend>
+<ul>
+<li>Check college notices regularly.</li>
+<li>Keep track of classes and assignments.</li>
+<li>Contact a teacher if you need help.</li>
+</ul>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>What I Learned</b></legend>
+<p>
+I learned how to organize portal information using headings,
+links, lists, sections, and a table.
+</p>
+</fieldset>
+</aside>
+</td>
+</tr>
+</table>
+<hr>
+</body>
+</html>
