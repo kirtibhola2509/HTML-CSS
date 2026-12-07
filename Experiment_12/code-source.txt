@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        /* Inheritance: text styles pass from body to most child elements */
+        * {
+    box-sizing: border-box;
+}
+header {
+    background: linear-gradient(135deg, #1f3a5f, #7046a5, #d94f8c);
+}
+/* Make the last section span both columns */
+.page-note {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #fff8e8, #f0eaff);
+    border-left: 7px solid #d94f8c;
+}
+.page-note h2 {
+    color: #7046a5;
+}
+.page-note p {
+    line-height: 1.8;
+}
+label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: bold;
+}
+input[type="text"] {
+    display: block;
+    margin-bottom: 12px;
+}
+a {
+    line-height: 1.8;
+}
+        body {
+            font-family: Arial, sans-serif;
+            color: #263247;
+            background-color: #eef2f7;
+            margin: 0;
+        }
+        /* Element selector: styles every h1 */
+        h1 {
+            text-align: center;
+            color: palevioletred;
+            background-color: rgb(128, 0, 30);
+            padding: 28px 15px 10px;
+            margin: 0;
+        }
+        h2 {
+            color: #1f3a5f;
+            margin-top: 0;
+        }
+        h3 {
+            color: #35577e;
+        }
+        header p {
+            color: white;
+            text-align: center;
+            background-color: #1f3a5f;
+            margin: 0;
+            padding: 0 15px 25px;
+        }
+        /* Main layout: two columns on larger screens */
+        main {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 22px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+        /* Class selector: styles each profile card */
+        .card {
+            background-color: lightgoldenrodyellow;
+            padding: 22px;
+            border: 1px solid #d5deea;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #1f3a5f15;
+        }
+        .card p {
+            line-height: 1.6;
+        }
+        /* ID selector: styles the student's name */
+        #name {
+            color: crimson;
+            font-size: 26px;
+            font-weight: bold;
+        }
+        /* Attribute selector: styles secure links and text inputs */
+        a[href^="https"] {
+            color: #187344;
+            font-weight: bold;
+        }
+        input[type="text"] {
+            width: 100%;
+            max-width: 320px;
+            padding: 10px;
+            border: 1px solid #9a7442;
+            border-radius: 6px;
+            background-color: #fff8dc;
+            font-size: 16px;
+        }
+        /* Child selector: styles lists directly inside a card */
+        .card > ul {
+            list-style-type: square;
+            line-height: 1.9;
+        }
+        /* Adjacent sibling selector: styles a paragraph right after a heading */
+        h2 + p {
+            font-style: italic;
+            color: #53657a;
+        }
+        /* Group selector: applies the same style to both heading levels */
+        h2,
+        h3 {
+            border-bottom: 2px solid #dce5ef;
+            padding-bottom: 8px;
+        }
+        /* Specificity demonstration:
+           This general paragraph rule makes text blue. */
+        p {
+            color: #2457a7;
+        }
+        /* This more specific rule makes this paragraph orange. */
+        .card p.demo {
+            color: #d46b08;
+            font-weight: bold;
+        }
+        /* An ID selector is more specific, so this paragraph becomes red. */
+        #special {
+            color: #c62828;
+        }
+        .tip {
+            background-color: #edf6ff;
+            border-left: 5px solid #4385d1;
+            padding: 12px 15px;
+            border-radius: 6px;
+        }
+        footer {
+            color: white;
+            background-color: #1f3a5f;
+            text-align: center;
+            padding: 16px;
+        }
+        footer p {
+            color: white;
+            margin: 0;
+        }
+        /* On a narrow screen, stack the cards in one column */
+        @media (max-width: 700px) {
+            main {
+                grid-template-columns: 1fr;
+                padding: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Profile</h1>
+        <p>A simple webpage showing CSS selectors and styling</p>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Personal Details</h2>
+            <p>Here are some basic details about the student.</p>
+            <p id="name">Kirti</p>
+            <p><strong>Roll Number:</strong> 2610990361</p>
+            <p><strong>Course:</strong> B.E. (CSE), Semester 1</p>
+            <p><strong>University:</strong> Chitkara University, Punjab</p>
+        </section>
+        <section class="card">
+            <h2>Subjects</h2>
+            <p>These are some subjects studied this semester.</p>
+            <ul>
+                <li>Introduction to Web Technologies</li>
+                <li>Fundamentals of Computer Science</li>
+                <li>Linear Algebra and Calculus</li>
+                <li>Structured Programming Concepts</li>
+                <li>Rudiments of Artificial Intelligence</li>
+                <li>Coursera programming</li>
+            </ul>
+        </section>
+        <section class="card">
+            <h2>CSS Specificity</h2>
+            <p class="demo">
+                This paragraph is orange because its class selector is more specific
+                than the general paragraph selector.
+            </p>
+            <p class="demo" id="special">
+                This paragraph is red because an ID selector is more specific.
+            </p>
+            <h3>How the browser compares selectors</h3>
+<p>
+    CSS specificity is often written as three numbers:
+    <strong>ID, class, element</strong>.
+</p>
+<ul>
+    <li><code>p</code> has specificity <strong>0-0-1</strong>.</li>
+    <li><code>.card p.demo</code> has specificity <strong>0-2-1</strong>.</li>
+    <li><code>#special</code> has specificity <strong>1-0-0</strong>.</li>
+</ul>
+<p>
+    The browser compares the numbers from left to right. An ID selector
+    outweighs any number of class or element selectors. 
+</p>
+<p class="tip">
+    <strong>In this card:</strong> the general paragraph rule makes text blue,
+    the class rule makes one paragraph orange, and the ID rule makes another
+    paragraph red.
+</p>
+        </section>
+        <section class="card">
+            <h2>Links and Input</h2>
+            <p>
+                <a href="https://www.chitkara.edu.in">Secure link (HTTPS)</a>
+                |
+                <a href="http://example.com">Regular link (HTTP)</a>
+            </p>
+            <p>Favourite subject:</p>
+            <input type="text" value="Web Technologies" aria-label="Favourite subject">
+        <section class="card">
+            <h2>What the selectors do</h2>
+            <h3>A quick guide</h3>
+            <ul>
+                <li><strong>Element:</strong> selects tags such as <code>h1</code> or <code>p</code>.</li>
+                <li><strong>Class:</strong> selects elements with a class, such as <code>.card</code>.</li>
+                <li><strong>ID:</strong> selects one element, such as <code>#name</code>.</li>
+                <li><strong>Attribute:</strong> selects elements by an attribute, such as <code>input[type="text"]</code>.</li>
+            </ul>
+       <h3>What if two rules are equally specific?</h3>
+    <p>
+        If two matching rules have the same specificity, the browser usually
+        applies the one that appears later in the CSS.
+    </p>
+   </section>
+   </body>
+</html>
