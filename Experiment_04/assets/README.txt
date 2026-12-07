@@ -1,0 +1,5 @@
+Some source examples refer to media files that were stored on the original computer.
+Those private/local files are not included. To display or play the media, place your own matching files in this folder:
+
+- WhatsApp Image 2026-10-14 at 21.00.06.jpeg
+- WhatsApp Image 2026-10-20 at 12.20.25.jpeg
