@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Demonstration Page</title>
+    <!-- Connect the external CSS file -->
+    <link rel="stylesheet" href="e11style.css">
+    <!-- Internal CSS: styles written inside this HTML file -->
+    <style>
+        body {
+            background-color: pink;
+            margin: 0;
+        }
+        h2 {
+            color: purple;
+        }
+        .internal-box {
+            background-color: beige;
+            border-left: 6px solid blue;
+        }
+        #note {
+            color: #26734d;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Inline CSS: style written directly on this heading -->
+        <h1 style="color: white; text-align: center;">
+            CSS Demonstration Page
+        </h1>
+        <p class="tagline">A beginner-friendly guide to CSS styling</p>
+    </header>
+    <main> <img align="right" , src="assets/images.jpeg" width="280" height="260"> <img align="right" , src="assets/images-2.jpeg" width="280" height="260">
+       <section class="box internal-box">
+    <h2>Internal CSS</h2>
+    <p>This box is styled using CSS written inside the HTML file.</p>
+    <p id="note">This paragraph uses an ID selector.</p>
+    <p class="internal-example">Internal CSS can change text color and size.</p>
+</section>
+<img align="right" , src="assets/external-css.webp" width="375" height="200">
+        <section class="box external-box">
+             <h2>External CSS</h2>
+            <p>This box uses styles from the separate <code>style11.css</code> file.</p>
+            <p class="units">This text uses different CSS units, such as rem, %, and vw.</p>
+        </section>
+<img align="right" , src="assets/images.png" width="275" height="350"><img align="right" , src="assets/https---dev-to-uploads.s3.amazonaws.com-uploads-articles-puy5i8k7zzovpp8g4lyt.jpg.webp" width="279" height="350">
+        <section class="box external-box">
+            <h2>Typography and Text Styling</h2>
+            <p class="bold-text">This text is bold.</p>
+            <p class="italic-text">This text is italic.</p>
+            <p class="upper-text">This text is uppercase.</p>
+            <p class="shadow-text">This text has a shadow.</p>
+            <p class="indent-text">
+                This paragraph is indented and justified. 
+            </p>
+        </section>
+        <img align="right" , src="assets/images-3.jpeg" width="390" height="207">
+        <section class="box external-box">
+    <h2>CSS Quick Guide</h2>
+    <p><strong>Selector:</strong> chooses what to style, like <code>p</code> or <code>.box</code>.</p>
+    <p><strong>Color:</strong> changes text or background color.</p>
+    <p><strong>Spacing:</strong> <code>margin</code> adds space outside; <code>padding</code> adds space inside.</p>
+    <div class="color-row">
+        <div class="color-card blue-card">Blue</div>
+        <div class="color-card purple-card">Purple</div>
+        <div class="color-card green-card">Green</div>
+    </div>
+</section>
+    </main>
+</body>
+</html>

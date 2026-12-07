@@ -1,0 +1,111 @@
+/* Apply these sizing rules to every element */
+* {
+    box-sizing: border-box;
+}
+/* Style the top of the page */
+header {
+    background: linear-gradient(135deg, #354b8c, #7046a5);
+    padding: 30px 20px;
+}
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+* {
+    box-sizing: border-box;
+}
+.tagline {
+    color: white;
+    text-align: center;
+    margin: 10px 0 0;
+}
+/* Let the main content fill the page */
+main {
+    width: 100%;
+    padding: 20px;
+}
+/* General paragraph style */
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+/* Shared style for each content box */
+.box {
+    width: 100%;
+    margin: 0 0 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+/* External CSS styles */
+.external-box {
+    background-color: white;
+    border: 2px solid #e0d9ee;
+    box-shadow: 0 4px 12px rgba(45, 35, 80, 0.08);
+}
+.units {
+    color: #ad3c43;
+    font-size: 1.1rem;
+    margin-left: 5%;
+}
+.bold-text {
+    font-weight: bold;
+}
+.italic-text {
+    color: #087f8c;
+    font-style: italic;
+}
+.upper-text {
+    color: #7046a5;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.shadow-text {
+    color: #d77916;
+    font-size: 24px;
+    text-shadow: 2px 2px 4px #ccc;
+}
+.indent-text {
+    text-align: justify;
+    text-indent: 40px;
+}
+/* Style the bottom of the page */
+footer {
+    background-color: #26345e;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+footer p {
+    color: white;
+    margin: 0;
+}
+.color-row {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+.color-card {
+    flex: 1;
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+.blue-card {
+    background-color: #4385d1;
+}
+.purple-card {
+    background-color: #7046a5;
+}
+.green-card {
+    background-color: #26734d;
+}
