@@ -1,0 +1,3 @@
+Experiment 07: Student Form With HTML5 Validation
+
+Aim: To improve a registration form by checking that required information is entered in the correct format.
