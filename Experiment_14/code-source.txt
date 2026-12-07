@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites Food Menu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            color: #342b27;
+            background: #fff8f0;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding: 14px 6%;
+            color: white;
+            background: linear-gradient(110deg, #851b16, #c44526);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            flex: 1;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 28px 22px;
+        }
+        .intro {
+            margin: 0 auto 28px;
+            max-width: 750px;
+            text-align: center;
+        }
+        .intro h2 {
+            margin: 0 0 10px;
+            color: #8b0000;
+            font-size: 2rem;
+        }
+        .intro p {
+            margin: 0;
+            color: #66554c;
+            line-height: 1.7;
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+        }
+        .item {
+            display: flex;
+            flex: 1 1 260px;
+            flex-direction: column;
+            max-width: 350px;
+            padding: 16px;
+            border: 1px solid #f0d9c7;
+            border-radius: 16px;
+            background: white;
+            box-shadow: 0 6px 16px #73351b16;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 22px #73351b24;
+        }
+        .photo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 145px;
+            margin-bottom: 14px;
+            border-radius: 12px;
+            color: white;
+            font-size: 3.5rem;
+        }
+        .pizza  { background: linear-gradient(135deg, #f39c35, #e65b35); }
+        .burger { background: linear-gradient(135deg, #d95d39, #9f2924); }
+        .pasta  { background: linear-gradient(135deg, #f3c64e, #e78d27); }
+        .salad  { background: linear-gradient(135deg, #62b66a, #258451); }
+        .shake  { background: linear-gradient(135deg, #b66bc2, #7041a0); }
+        .fries  { background: linear-gradient(135deg, #f3a43b, #d35b20); }
+        .category {
+            margin: 0 0 5px;
+            color: #a04c31;
+            font-size: 0.8rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .item h3 {
+            margin: 0 0 8px;
+            color: #38251d;
+            font-size: 1.25rem;
+        }
+        .item p.description {
+            flex-grow: 1;
+            margin: 0 0 16px;
+            color: #66554c;
+            line-height: 1.6;
+        }
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding-top: 12px;
+            border-top: 1px solid #f1e4da;
+        }
+        .price {
+            color: #21834a;
+            font-size: 1.15rem;
+            font-weight: bold;
+        }
+        .order {
+            padding: 9px 16px;
+            border: 0;
+            border-radius: 20px;
+            color: white;
+            background: #8b0000;
+            font-size: 0.95rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .order:hover {
+            background: #c44526;
+        }
+        .about {
+            margin-top: 30px;
+            padding: 22px;
+            border-left: 6px solid #e58b38;
+            border-radius: 12px;
+            background: #fff0df;
+        }
+        .about h2 {
+            margin: 0 0 8px;
+            color: #8b0000;
+        }
+        .about p {
+            margin: 0;
+            color: #59473d;
+            line-height: 1.7;
+        }
+        footer {
+            padding: 18px 20px;
+            color: white;
+            background: #51251d;
+            text-align: center;
+        }
+        footer p {
+            margin: 4px;
+            line-height: 1.5;
+        }
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                justify-content: center;
+            }
+            main {
+                padding: 22px 14px;
+            }
+            .item {
+                width: 100%;
+                max-width: 420px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍽️ Tasty Bites</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#about">About Us</a>
+        </nav>
+    </header>
+    <main id="home">
+        <section class="intro">
+            <h2>Fresh, Tasty & Made for You</h2>
+            <p>
+                Welcome to Tasty Bites! Explore our favourite dishes, made with
+                fresh ingredients and served with a smile. Choose a meal for
+                lunch, dinner, or a quick snack.
+            </p>
+        </section>
+        <section class="menu" id="menu">
+            <article class="item">
+                <div class="photo pizza" aria-label="Pizza illustration">🍕</div>
+                <p class="category">Baked fresh</p>
+                <h3>Cheese Pizza</h3>
+                <p class="description">Freshly baked pizza topped with mozzarella cheese and tangy tomato sauce.</p>
+                <div class="price-row">
+                    <span class="price">₹249</span>
+                    <button class="order" type="button">Order Now</button>
+                </div>
+            </article>
+            <article class="item">
+                <div class="photo burger" aria-label="Burger illustration">🍔</div>
+                <p class="category">Customer favourite</p>
+                <h3>Veg Burger</h3>
+                <p class="description">A crispy vegetable patty with lettuce, tomato, and our special sauce.</p>
+                <div class="price-row">
+                    <span class="price">₹129</span>
+                    <button class="order" type="button">Order Now</button>
+                </div>
+            </article>
+            <article class="item">
+                <div class="photo pasta" aria-label="Pasta illustration">🍝</div>
+                <p class="category">Creamy & comforting</p>
+                <h3>White Sauce Pasta</h3>
+                <p class="description">Creamy pasta tossed with herbs and a mild, delicious sauce.</p>
+                <div class="price-row">
+                    <span class="price">₹179</span>
+                    <button class="order" type="button">Order Now</button>
+                </div>
+            </article>
+            <article class="item">
+                <div class="photo salad" aria-label="Salad illustration">🥗</div>
+                <p class="category">Fresh choice</p>
+                <h3>Green Salad</h3>
+                <p class="description">A healthy mix of crisp, seasonal vegetables with a light dressing.</p>
+                <div class="price-row">
+                    <span class="price">₹99</span>
+                    <button class="order" type="button">Order Now</button>
+                </div>
+            </article>
+            <article class="item">
+                <div class="photo shake" aria-label="Milkshake illustration">🥤</div>
+                <p class="category">Cool treat</p>
+                <h3>Chocolate Shake</h3>
+                <p class="description">A thick, creamy chocolate milkshake served chilled.</p>
+                <div class="price-row">
+                    <span class="price">₹119</span>
+                    <button class="order" type="button">Order Now</button>
+                </div>
+            </article>
+            <article class="item">
+                <div class="photo fries" aria-label="French fries illustration">🍟</div>
+                <p class="category">Perfect side</p>
+                <h3>French Fries</h3>
+                <p class="description">Golden, crispy potato fries with a tasty seasoning.</p>
+                <div class="price-row">
+                    <span class="price">₹89</span>
+                    <button class="order" type="button">Order Now</button>
+                </div>
+            </article>
+        </section>
+        <section class="about" id="about">
+            <h2>A Little About Our Menu</h2>
+            <p>
+                Our menu has something for everyone, from a cheesy pizza to a
+                fresh salad or a sweet chocolate shake. The flexible card layout
+                uses Flexbox to arrange items, wrap them onto new rows, and keep
+                their content neatly aligned. Resize the browser window to see
+                how the menu changes for smaller screens.
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>Menu prices are shown in rupees. Thanks for visiting!</p>
+    </footer>
+</body>
+</html>
