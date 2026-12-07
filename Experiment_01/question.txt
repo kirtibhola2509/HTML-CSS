@@ -1,0 +1,36 @@
+Experiment 01: Client–Server Architecture and HTTP Requests
+
+Aim: To understand how a browser communicates with a web server.
+
+Theory and observation tasks:
+1. Client–Server Architecture
+Definition: It is a model in which two main components communicate with each other:
+Client – the user’s device or browser (e.g., Chrome, Edge, Firefox) that requests data or services.
+Server – a machine or program that stores, processes, and provides data or services.
+How it works:
+A client (browser) sends a request to the server (e.g., by typing www.google.com).
+The server processes the request (looks up data, runs logic, etc.).
+The server sends back a response (HTML, CSS, JS, JSON, images, etc.).
+The browser displays the response to the user.
+Key Points:
+Communication usually happens using the HTTP/HTTPS protocol.
+Clients initiate communication; servers respond.
+2. Observation of HTTP Requests and Responses Using Browser Developer Tools
+A. Request Observations
+Request Method: For example, GET (fetch data), POST (send data), PUT, DELETE.
+Request URL:
+The exact resource being requested (e.g., https://example.com/style.css).
+Request Headers:
+Information sent from the client to the server (e.g., User-Agent, Accept, Content-Type).
+Query Parameters / Payload: For forms, we can see the data sent along with the request.
+B. Response Observations
+Status Code:
+200 OK → Successful
+404 Not Found → Resource missing
+500 Internal Server Error → Server issue
+Response Headers: Metadata such as Content-Type: text/html, Cache-Control, Set-Cookie.
+Response Body: The actual content (HTML, JSON, CSS, image, etc.).
+Size of Response: How large the data file is (KB/MB).
+Timing: How long the request and response took.
+
+Note: This experiment is a theory and browser-inspection activity in the source document. code.html is a study page; use browser Developer Tools to perform the observations.
