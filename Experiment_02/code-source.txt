@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Personal Profile</title>
+<style>
+body {
+margin: 0;
+background-color: lightpink;
+}
+header {
+background-color: lightblue;
+text-align: center;
+}
+</style>
+</head>
+<body>
+<header>
+<h1><font color="purple">My Personal Profile</font></h1>
+<p><font color="purple">A little introduction about me</font></p>
+</header>
+<main>
+<section><img align="right" src="assets/WhatsApp Image 2026-10-14 at 20.28.49.jpeg"
+height="290" alt="Portrait of Kirti">
+<h2>Introduction</h2>
+<p>
+<font color="green">
+Hello everyone! My name is Kirti. I am a student who enjoys learning
+new things and developing useful skills. I created this webpage as
+part of my Introduction to Web Technologies practical work. I am
+learning how websites are made using HTML. HTML helps organize
+webpage content into headings, paragraphs, lists, hyperlinks, and
+other elements. I am also beginning to understand how a browser
+displays those elements as a webpage.
+</font>
+</p>
+</section>
+<section>
+<h2>My Interests</h2>
+<p><font color="green">In my free time, I enjoy activities such as:</font></p>
+<ul>
+<font color="green">
+<li>I enjoy learning new things because it helps me gain knowledge and develop new skills.</li>
+<li>I enjoy dancing because it lets me express myself, stay active, and have fun.</li>
+<li>I enjoy acting because it lets me express different emotions and build confidence.</li>
+<li>I enjoy learning about computers.</li>  <img align="right" src="assets/WhatsApp Image 2026-10-19 at 21.25.20.jpeg"
+width="400" height="250" alt="A photograph related to computers">
+</font>
+</ul>
+</section>
+<section>
+<h2>My Education</h2>
+<p>
+<font color="green">
+I am currently studying at Chitkara University in Rajpura, Punjab,
+India. I completed my 10th and 12th grades in my hometown of Rohtak,
+Haryana. My studies help me build knowledge, practise communication,
+and learn how to solve problems step by step.I am studying Computer Science and Engineering (CSE). It teaches me about computers, programming, software, and how technology can be used to solve problems. I am also learning subjects such as web technologies and structured programming.
+</p>
+</font>
+</p>
+<h3>Subjects I Am Learning</h3>
+<ul>
+<font color="green">
+<li>Introduction to Web Technologies: Learning how to create webpages using HTML, CSS, and JavaScript.</li><img align="right" src="assets/WhatsApp Image 2026-10-14 at 20.39.43.jpeg" width="440" height="200"
+>
+<li>Fundamentals of Computer Science:  Learning about computers, software, data, and problem-solving.</li>
+<li>Linear Algebra and Calculus:Studying mathematical ideas used in science and technology. </li>
+<li>Structured Programming Concepts: Learning to write programs in clear steps using conditions and loops. </li>
+</font>
+</ul>
+</section>
+<section>
+<h2>My Goals</h2>
+<p>
+<font color="green">
+My short-term goal is to understand the fundamentals of web development
+and complete my practical work carefully. In the future, I hope to
+continue learning about technology and use what I learn to create
+helpful projects. One important thing I have learned is that a webpage
+is built in small parts. By practising one element at a time, I can
+gradually create a complete and well-organized page. <img align="right" src="assets/WhatsApp Image 2026-10-20 at 11.26.36.jpeg"
+width="400" height="220" alt="A picture related to my goals"></p>
+</font>
+</p>
+</section>
+<section>
+<h2>Contact</h2>
+<li><font color="green">Student: Kirti</font></li>
+<li><font color="green">Course: Computer Science and Engineering</font></li>
+<li><font color="green">University: Chitkara University, Punjab</font></li>
+<li><font color="green">Email: student@example.com</font></li>
+<li>You can contact me about my studies, web projects, or college activities.</li>
+</section>
+</main>
+</body>
+</html>
