@@ -1,0 +1,3 @@
+Experiment 10: Improving Webpage Accessibility Using HTML
+
+Aim: To create a simple college webpage with accessibility features, including clear headings, descriptive links, alternative text for an image, and labelled form fields.
