@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News Portal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            color: #26334a;
+            background-color: #f1f4f9;
+        }
+        header {
+            padding: 2.5vw 20px;
+            color: white;
+            text-align: center;
+            background: linear-gradient(120deg, pink, purple, #7b2f59);
+        }
+        header h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+        }
+        header p {
+            margin: 10px 0 0;
+            font-size: 1.05rem;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            background-color: #16213e;
+        }
+        nav a {
+            padding: 9px 14px;
+            border-radius: 20px;
+            color: white;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #e94560;
+        }
+        .breaking {
+            padding: 11px 6%;
+            color: white;
+            background-color: #e94560;
+            font-size: 0.95rem;
+        }
+        .breaking strong {
+            margin-right: 8px;
+            text-transform: uppercase;
+        }
+        main {
+            flex: 1;
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 24px 0;
+        }
+        .welcome {
+            margin-bottom: 22px;
+            padding: 20px;
+            border-radius: 14px;
+            background-color: beige;
+            box-shadow: 0 4px 14px #1b315015;
+        }
+        .welcome h2 {
+            margin: 0 0 8px;
+            color: #173b68;
+        }
+        .welcome p {
+            margin: 0;
+            line-height: 1.7;
+        }
+        .news-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.7fr) minmax(250px, 1fr);
+            gap: 22px;
+        }
+        .banner {
+            display: flex;
+            min-height: 230px;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            padding: 24px;
+            border-radius: 16px;
+            color: beige;
+            text-align: center;
+            background:
+                linear-gradient(120deg, pink, #533483bb),
+                linear-gradient(45deg, #e94560, #f5a623);
+        }
+        .banner h2 {
+            margin: 0 0 10px;
+            font-size: clamp(1.8rem, 4vw, 2.7rem);
+        }
+        .banner p {
+            max-width: 600px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        .news-box {
+            margin-bottom: 18px;
+            padding: 20px;
+            border-radius: 14px;
+            border-left: 5px solid #e94560;
+            background-color: lightgrey;
+            box-shadow: 0 4px 14px #1b315015;
+        }
+        .news-box h2,
+        .news-box h3 {
+            margin: 0 0 10px;
+            color: #173b68;
+        }
+        .news-box p {
+            margin: 0 0 10px;
+            line-height: 1.7;
+        }
+        .news-box p:last-child {
+            margin-bottom: 0;
+        }
+        .tag {
+            display: inline-block;
+            margin-bottom: 10px;
+            padding: 5px 10px;
+            border-radius: 14px;
+            color: #8d2440;
+            background-color: #ffe5eb;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .side-news .news-box:nth-child(2) {
+            border-left-color: #398c74;
+        }
+        .side-news .news-box:nth-child(3) {
+            border-left-color: #e5a12b;
+        }
+        .side-news .news-box:nth-child(4) {
+            border-left-color: #6750a4;
+        }
+        .read-more {
+            color: #b22d4b;
+            font-weight: bold;
+        }
+        .explainer {
+            margin-top: 22px;
+            padding: 22px;
+            border-radius: 14px;
+            background-color: #e4efff;
+        }
+        .explainer h2 {
+            margin-top: 0;
+            color: #173b68;
+        }
+        .explainer p {
+            margin-bottom: 0;
+            line-height: 1.7;
+        }
+        footer {
+            padding: 18px;
+            color: white;
+            background-color: #14213d;
+            text-align: center;
+        }
+        footer p {
+            margin: 5px;
+            line-height: 1.5;
+        }
+        /* Tablet layout */
+        @media (max-width: 800px) {
+            main {
+                width: 92%;
+            }
+            .news-layout {
+                grid-template-columns: 1fr;
+            }
+            .banner {
+                min-height: 190px;
+            }
+        }
+        /* Phone layout */
+        @media (max-width: 500px) {
+            body {
+                font-size: 0.95rem;
+            }
+            header {
+                padding: 24px 14px;
+            }
+            nav {
+                gap: 4px;
+            }
+            nav a {
+                padding: 8px 10px;
+            }
+            main {
+                width: 94%;
+                padding: 16px 0;
+            }
+            .news-box,
+            .welcome,
+            .explainer {
+                padding: 16px;
+            }
+            .banner {
+                min-height: 170px;
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Stories, ideas, and updates from around the world</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#india">India</a>
+        <a href="#world">World</a>
+        <a href="#sports">Sports</a>
+        <a href="#technology">Technology</a>
+    </nav>
+    <div class="breaking">
+        <strong>Top update:</strong>
+        Students explore new ways to build websites that work on every screen.
+    </div>
+    <main id="home">
+        <section class="welcome">
+            <h2>Good day, readers!</h2>
+            <p>
+                Welcome to the Daily News Portal. Find the latest campus,
+                technology, sports, and world updates below. This page uses a
+                responsive layout, so its stories rearrange to fit your screen.
+            </p>
+        </section>
+        <div class="news-layout">
+            <section class="main-news" id="india">
+                <div class="banner">
+                    <div>
+                        <h2>Today’s Top Story</h2>
+                        <p>
+                            Students are learning how responsive design helps
+                            websites look clear on phones, tablets, and computers.
+                        </p>
+                    </div>
+                </div>
+                <article class="news-box">
+                    <span class="tag">Education</span>
+                    <h2>Students Learn Web Technologies</h2>
+                    <p>
+                        Universities are introducing practical web technology
+                        courses so students can build websites and understand how
+                        they work. Lessons include HTML for page structure, CSS
+                        for design, and responsive techniques for different screen
+                        sizes.
+                    </p>
+                    <p>
+                        Students can practise by creating menus, profiles, news
+                        pages, and other small projects. These activities help
+                        connect classroom topics with real examples.
+                    </p>
+                    <span class="read-more">Campus News · 4 min read</span>
+                </article>
+                <article class="news-box" id="technology">
+                    <span class="tag">Technology</span>
+                    <h2>New Smartphones Focus on Everyday Needs</h2>
+                    <p>
+                        Several companies have announced phones with improved
+                        cameras, longer battery life, and accessibility features.
+                        These changes aim to make everyday tasks like taking
+                        photos, reading, and video calling easier.
+                    </p>
+                    <p>
+                        Experts recommend comparing features and prices carefully
+                        before choosing a device. A phone that suits one person
+                        may not be the right fit for someone else.
+                    </p>
+                    <span class="read-more">Tech Desk · 3 min read</span>
+                </article>
+            </section>
+            <aside class="side-news">
+                <article class="news-box" id="sports">
+                    <span class="tag">Sports</span>
+                    <h3>College Cricket Team Wins Final</h3>
+                    <p>
+                        The college team won the inter-university final after a
+                        close match. Players and coaches credited teamwork and
+                        steady practice for the result.
+                    </p>
+                </article>
+                <article class="news-box">
+                    <span class="tag">Weather</span>
+                    <h3>Clear Skies Expected in Punjab</h3>
+                    <p>
+                        The forecast points to mostly clear skies over the next
+                        few days. Remember to check a current local forecast
+                        before making outdoor plans.
+                    </p>
+                </article>
+                <article class="news-box">
+                    <span class="tag">Learning</span>
+                    <h3>Free Coding Workshops Announced</h3>
+                    <p>
+                        Beginner-friendly online workshops will introduce
+                        programming basics. Participants will practise with
+                        examples and can learn at their own pace.
+                    </p>
+                </article>
+                <article class="news-box">
+                    <span class="tag">Quick Read</span>
+                    <h3>Small Steps for Safer Browsing</h3>
+                    <p>
+                        Use strong, unique passwords, keep software updated, and
+                        pause before opening unexpected links or attachments.
+                    </p>
+                </article>
+            </aside>
+        </div>
+</body>
+</html>
