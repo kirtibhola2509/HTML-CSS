@@ -1,0 +1,3 @@
+Experiment 06: Student Registration Form
+
+Aim: To create an HTML5 form that collects student information using text fields, radio buttons, checkboxes, a dropdown list, and buttons.
